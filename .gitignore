@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.user
+.qtcreator/
+build/
+dist/
+tests/
+docs/
+README.md

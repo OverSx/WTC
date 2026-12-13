@@ -1,0 +1,9 @@
+[project]
+name = "wtc"
+version = "1.0.0"
+description = "Weekly meal planner — Qt Quick and Python"
+requires-python = ">=3.11,<3.15"
+dependencies = ["PySide6>=6.10,<7"]
+
+[tool.pyside6-project]
+files = ["app/yarmarka_worker.py", "app/yarmarka.py", "app/yarmarka_catalog.py", "app/worker_result.py", "assets/branding/wtc_with_name.png", "assets/branding/wtc.ico", "app/noste_worker.py", "app/noste.py", "qml/NavigationIcon.qml", "main.py", "app/__init__.py", "app/catalog.py", "app/planner.py", "app/menu_builder.py", "app/recipe_rules.py", "app/meal_edits.py", "app/shopping.py", "app/product_matching.py", "app/product_dictionary.json", "qml/ProductMappingDialog.qml", "qml/StoreShoppingDialog.qml", "app/tergi.py", "app/tergi_worker.py", "app/backend.py", "app/food_import.py", "app/food_loader.py", "app/food_search.py", "app/food_discovery.py", "app/countries.py", "qml/Main.qml", "qml/RecipeDialog.qml", "qml/AddRecipeDialog.qml", "qml/HomePage.qml", "qml/WeekPicker.qml", "qml/MealScheduleDialog.qml", "qml/PreferencesPage.qml", "qml/NumberField.qml", "qml/ChoiceBox.qml", "qml/ActionButton.qml", "qml/Panel.qml", "qml/MealCard.qml", "qml/ShoppingRow.qml", "qml/RatingButton.qml", "README.md", "requirements.txt", "tests/test_planner.py", "tests/test_countries.py", "docs/DATA_SOURCES.md", "docs/PRODUCT_MATCHING.md"]
